@@ -1,0 +1,11 @@
+flask
+flask-cors
+pymongo
+dnspython
+bcrypt
+gunicorn
+numpy
+scikit-learn
+pandas
+python-dotenv
+streamlit
